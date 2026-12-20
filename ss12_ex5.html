@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luyện tập vòng lặp (2)</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 30px;
+        }
+
+        h1 {
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        .buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        button {
+            padding: 10px 16px;
+            font-size: 14px;
+            border: 1px solid #3a6fdf;
+            border-radius: 5px;
+            background-color: #ffffff;
+            color: #3a6fdf;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #3a6fdf;
+            color: #ffffff;
+        }
+
+        #result {
+            min-height: 100px;
+            padding: 16px;
+            border: 1px solid #dddddd;
+            border-radius: 5px;
+            background-color: #f9f9f9;
+            font-family: "Courier New", Courier, monospace;
+            font-size: 16px;
+            line-height: 1.5;
+            white-space: pre;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+<body>
+    <h1>Luyện tập vòng lặp (2)</h1>
+    <div class="buttons">
+        <button onclick="bai1()">Bài 1: Dãy Fibonacci</button>
+        <button onclick="bai2()">Bài 2: Giai thừa</button>
+        <button onclick="bai3()">Bài 3: Tam giác vuông</button>
+        <button onclick="bai4()">Bài 4: Hình chữ nhật rỗng</button>
+        <button onclick="bai5()">Bài 5: Lãi ngân hàng</button>
+    </div>
+    <div id="result">Bấm vào một bài để xem kết quả.</div>
+
+    <script src="ss12_ex5.js"></script>
+</body>
+</html>

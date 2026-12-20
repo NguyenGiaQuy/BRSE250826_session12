@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luyện tập vòng lặp (1)</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 30px;
+        }
+
+        h1 {
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        .buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        button {
+            padding: 10px 16px;
+            font-size: 14px;
+            border: 1px solid #3a6fdf;
+            border-radius: 5px;
+            background-color: #ffffff;
+            color: #3a6fdf;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #3a6fdf;
+            color: #ffffff;
+        }
+
+        #result {
+            min-height: 100px;
+            padding: 16px;
+            border: 1px solid #dddddd;
+            border-radius: 5px;
+            background-color: #f9f9f9;
+            line-height: 1.8;
+        }
+    </style>
+</head>
+<body>
+    <h1>Luyện tập vòng lặp (1)</h1>
+    <div class="buttons">
+        <button onclick="bai1()">Bài 1: Đếm 1 đến 100</button>
+        <button onclick="bai2()">Bài 2: Nhiệt độ</button>
+        <button onclick="bai3()">Bài 3: 20 số Fibonacci</button>
+        <button onclick="bai4()">Bài 4: Fibonacci chia hết cho 5</button>
+        <button onclick="bai5()">Bài 5: Tổng 20 số Fibonacci</button>
+        <button onclick="bai6()">Bài 6: Tổng 30 số chia hết cho 7</button>
+        <button onclick="bai7()">Bài 7: FizzBuzz</button>
+    </div>
+    <div id="result">Bấm vào một bài để xem kết quả.</div>
+
+    <script src="ss12_ex4.js"></script>
+</body>
+</html>
